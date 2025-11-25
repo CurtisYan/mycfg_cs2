@@ -1,0 +1,2 @@
+变刀：ent_fire weapon_knife changesubclass 508
+cfg是游戏全局cfg，730是个人用户cfg
